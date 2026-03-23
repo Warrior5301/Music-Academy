@@ -22,6 +22,10 @@ A modern, responsive website for a music academy built with Next.js, featuring b
 - **Font**: Geist Sans & Geist Mono
 - **Icons**: Custom SVG icons and images
 
+## 🔥 Project is Live...
+
+- **Vercel-Link**: https://music-academy-q6ai-a09u15qrn-abhishek-vermas-projects-dcb24053.vercel.app/
+
 ## 📁 Project Structure
 
 ```
